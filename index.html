@@ -9,11 +9,7 @@
 <style>
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap');
 
-*{
-    margin:0;
-    padding:0;
-    box-sizing:border-box;
-}
+*{margin:0;padding:0;box-sizing:border-box}
 
 :root{
     --red:#ff1744;
@@ -39,504 +35,241 @@ body{
 }
 
 body:before{
-    content:"";
-    position:fixed;
-    width:350px;
-    height:350px;
-    top:-150px;
-    right:-100px;
-    background:var(--red);
-    opacity:.10;
-    filter:blur(120px);
-    pointer-events:none;
+    content:"";position:fixed;width:350px;height:350px;top:-150px;right:-100px;
+    background:var(--red);opacity:.10;filter:blur(120px);pointer-events:none;
 }
 
 body:after{
-    content:"";
-    position:fixed;
-    width:300px;
-    height:300px;
-    bottom:-150px;
-    left:-100px;
-    background:var(--red);
-    opacity:.07;
-    filter:blur(110px);
-    pointer-events:none;
+    content:"";position:fixed;width:300px;height:300px;bottom:-150px;left:-100px;
+    background:var(--red);opacity:.07;filter:blur(110px);pointer-events:none;
 }
 
 /* HEADER */
-
 header{
-    position:sticky;
-    top:0;
-    z-index:1000;
-    height:72px;
-    display:flex;
-    align-items:center;
-    justify-content:space-between;
+    position:sticky;top:0;z-index:1000;height:72px;
+    display:flex;align-items:center;justify-content:space-between;
     padding:0 6%;
     background:rgba(5,5,5,.82);
     backdrop-filter:blur(20px);
     border-bottom:1px solid rgba(255,255,255,.06);
 }
 
-.brand{
-    display:flex;
-    align-items:center;
-    gap:12px;
-}
+.brand{display:flex;align-items:center;gap:12px}
 
 .brand-mark{
-    width:42px;
-    height:42px;
-    display:flex;
-    align-items:center;
-    justify-content:center;
-    border-radius:12px;
-    background:linear-gradient(145deg,#ff1744,#79001d);
-    font-size:18px;
-    font-weight:900;
-    box-shadow:0 0 25px rgba(255,23,68,.35);
+    width:42px;height:42px;display:flex;align-items:center;justify-content:center;
+    border-radius:12px;background:linear-gradient(145deg,#ff1744,#79001d);
+    font-size:18px;font-weight:900;box-shadow:0 0 25px rgba(255,23,68,.35);
 }
 
-.brand-name{
-    font-size:14px;
-    font-weight:800;
-    letter-spacing:1px;
-}
-
+.brand-name{font-size:14px;font-weight:800;letter-spacing:1px}
 .brand-name span{color:var(--red)}
 
 .back-btn{
-    text-decoration:none;
-    color:#fff;
-    border:1px solid rgba(255,23,68,.35);
-    border-radius:30px;
-    padding:10px 17px;
-    font-size:12px;
-    font-weight:700;
-    transition:.3s;
+    text-decoration:none;color:#fff;
+    border:1px solid rgba(255,23,68,.35);border-radius:30px;
+    padding:10px 17px;font-size:12px;font-weight:700;transition:.3s;
 }
 
 .back-btn:hover{
-    background:var(--red);
-    border-color:var(--red);
+    background:var(--red);border-color:var(--red);
     box-shadow:0 0 25px rgba(255,23,68,.35);
 }
 
 /* HERO */
-
 .hero{
-    min-height:470px;
-    display:flex;
-    align-items:center;
-    justify-content:center;
-    text-align:center;
-    padding:70px 20px 50px;
-    position:relative;
+    min-height:470px;display:flex;align-items:center;justify-content:center;
+    text-align:center;padding:70px 20px 50px;position:relative;
 }
 
 .hero-inner{max-width:900px}
 
 .hero-label{
-    display:inline-block;
-    padding:8px 17px;
-    border-radius:30px;
-    border:1px solid rgba(255,23,68,.30);
-    background:rgba(255,23,68,.06);
-    color:#ff6682;
-    font-size:11px;
-    font-weight:800;
-    letter-spacing:3px;
-    margin-bottom:25px;
+    display:inline-block;padding:8px 17px;border-radius:30px;
+    border:1px solid rgba(255,23,68,.30);background:rgba(255,23,68,.06);
+    color:#ff6682;font-size:11px;font-weight:800;letter-spacing:3px;margin-bottom:25px;
 }
 
 .hero h1{
-    font-size:clamp(52px,10vw,110px);
-    line-height:.88;
-    letter-spacing:-6px;
-    font-weight:900;
+    font-size:clamp(52px,10vw,110px);line-height:.88;letter-spacing:-6px;font-weight:900;
 }
 
-.hero h1 span{
-    color:var(--red);
-    text-shadow:0 0 30px rgba(255,23,68,.25);
-}
+.hero h1 span{color:var(--red);text-shadow:0 0 30px rgba(255,23,68,.25)}
 
 .hero p{
-    max-width:650px;
-    margin:28px auto 0;
-    color:#929292;
-    line-height:1.8;
-    font-size:14px;
+    max-width:650px;margin:28px auto 0;color:#929292;line-height:1.8;font-size:14px;
 }
 
 /* MAIN */
-
-.container{
-    width:90%;
-    max-width:1200px;
-    margin:auto;
-    padding-bottom:80px;
-}
-
+.container{width:90%;max-width:1200px;margin:auto;padding-bottom:80px}
 .section{margin-bottom:65px}
-
 .section-heading{margin-bottom:22px}
 
 .section-heading small{
-    color:var(--red);
-    font-size:10px;
-    font-weight:800;
-    letter-spacing:3px;
+    color:var(--red);font-size:10px;font-weight:800;letter-spacing:3px;
 }
 
-.section-heading h2{
-    margin-top:8px;
-    font-size:30px;
-    font-weight:800;
-}
+.section-heading h2{margin-top:8px;font-size:30px;font-weight:800}
 
 .live-bar{
-    display:flex;
-    align-items:center;
-    gap:9px;
-    margin-bottom:20px;
-    color:#777;
-    font-size:11px;
+    display:flex;align-items:center;gap:9px;margin-bottom:20px;color:#777;font-size:11px;
 }
 
 .live-dot{
-    width:7px;
-    height:7px;
-    border-radius:50%;
-    background:#ff1744;
-    box-shadow:0 0 12px #ff1744;
+    width:7px;height:7px;border-radius:50%;background:#ff1744;box-shadow:0 0 12px #ff1744;
 }
 
 /* CARDS */
-
-.grid{
-    display:grid;
-    grid-template-columns:repeat(2,minmax(0,1fr));
-    gap:18px;
-}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
 
 .card{
-    position:relative;
-    min-height:175px;
-    padding:28px;
-    border-radius:24px;
-    background:
-        linear-gradient(
-            145deg,
-            rgba(255,255,255,.045),
-            rgba(255,255,255,.008)
-        ),
-        var(--card);
-    border:1px solid var(--border);
-    overflow:hidden;
-    cursor:pointer;
-    transition:.35s ease;
+    position:relative;min-height:175px;padding:28px;border-radius:24px;
+    background:linear-gradient(145deg,rgba(255,255,255,.045),rgba(255,255,255,.008)),var(--card);
+    border:1px solid var(--border);overflow:hidden;cursor:pointer;transition:.35s ease;
 }
 
 .card:before{
-    content:"";
-    position:absolute;
-    width:180px;
-    height:180px;
-    right:-100px;
-    bottom:-100px;
-    background:var(--red);
-    filter:blur(80px);
-    opacity:.08;
-    transition:.35s;
+    content:"";position:absolute;width:180px;height:180px;right:-100px;bottom:-100px;
+    background:var(--red);filter:blur(80px);opacity:.08;transition:.35s;
 }
 
 .card:hover{
-    transform:translateY(-6px);
-    border-color:rgba(255,23,68,.60);
-    box-shadow:
-        0 20px 50px rgba(0,0,0,.55),
-        0 0 30px rgba(255,23,68,.12);
+    transform:translateY(-6px);border-color:rgba(255,23,68,.60);
+    box-shadow:0 20px 50px rgba(0,0,0,.55),0 0 30px rgba(255,23,68,.12);
 }
 
 .card:hover:before{opacity:.20}
 
-.card-top{
-    display:flex;
-    justify-content:space-between;
-    align-items:flex-start;
-}
-
-.card-number{
-    color:#444;
-    font-size:11px;
-    font-weight:800;
-    letter-spacing:2px;
-}
-
-.card h3{
-    margin-top:35px;
-    font-size:19px;
-    font-weight:800;
-}
-
-.card p{
-    margin-top:9px;
-    color:#888;
-    font-size:12px;
-    line-height:1.7;
-}
+.card-top{display:flex;justify-content:space-between;align-items:flex-start}
+.card-number{color:#444;font-size:11px;font-weight:800;letter-spacing:2px}
+.card h3{margin-top:35px;font-size:19px;font-weight:800}
+.card p{margin-top:9px;color:#888;font-size:12px;line-height:1.7}
 
 .card-arrow{
-    position:absolute;
-    right:25px;
-    bottom:22px;
-    color:var(--red);
-    font-size:19px;
+    position:absolute;right:25px;bottom:22px;color:var(--red);font-size:19px;
 }
 
 /* PYQ */
-
-.pyq-grid{
-    display:grid;
-    grid-template-columns:repeat(4,minmax(0,1fr));
-    gap:15px;
-}
+.pyq-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:15px}
 
 .department{
-    padding:25px 18px;
-    text-align:center;
-    border-radius:21px;
-    background:#0c0c0e;
-    border:1px solid var(--border);
-    cursor:pointer;
-    transition:.3s;
+    padding:25px 18px;text-align:center;border-radius:21px;background:#0c0c0e;
+    border:1px solid var(--border);cursor:pointer;transition:.3s;
 }
 
 .department:hover{
-    transform:translateY(-6px);
-    border-color:var(--red);
+    transform:translateY(-6px);border-color:var(--red);
     box-shadow:0 0 30px rgba(255,23,68,.14);
 }
 
-.department-title{
-    font-size:15px;
-    font-weight:800;
-}
-
-.department-sub{
-    display:block;
-    margin-top:8px;
-    color:#666;
-    font-size:10px;
-}
+.department-title{font-size:15px;font-weight:800}
+.department-sub{display:block;margin-top:8px;color:#666;font-size:10px}
 
 /* MODAL */
-
 .modal{
-    position:fixed;
-    inset:0;
-    z-index:2000;
-    display:none;
-    align-items:center;
-    justify-content:center;
-    padding:20px;
-    background:rgba(0,0,0,.82);
-    backdrop-filter:blur(14px);
+    position:fixed;inset:0;z-index:2000;display:none;align-items:center;justify-content:center;
+    padding:20px;background:rgba(0,0,0,.82);backdrop-filter:blur(14px);
 }
 
 .modal.active{display:flex}
 
 .modal-box{
-    width:100%;
-    max-width:700px;
-    max-height:85vh;
-    overflow:auto;
-    padding:28px;
-    background:#0b0b0d;
-    border:1px solid rgba(255,23,68,.35);
-    border-radius:27px;
+    width:100%;max-width:700px;max-height:85vh;overflow:auto;padding:28px;
+    background:#0b0b0d;border:1px solid rgba(255,23,68,.35);border-radius:27px;
     box-shadow:0 0 70px rgba(255,23,68,.15);
 }
 
 .modal-header{
-    display:flex;
-    align-items:center;
-    justify-content:space-between;
-    margin-bottom:22px;
+    display:flex;align-items:center;justify-content:space-between;margin-bottom:22px;
 }
 
 .modal-header h2{font-size:22px}
 
 .close-btn{
-    width:38px;
-    height:38px;
-    border-radius:50%;
-    border:1px solid #2b2b2b;
-    background:#151515;
-    color:white;
-    font-size:18px;
-    cursor:pointer;
+    width:38px;height:38px;border-radius:50%;border:1px solid #2b2b2b;
+    background:#151515;color:white;font-size:18px;cursor:pointer;
 }
 
-.semester-grid{
-    display:grid;
-    grid-template-columns:repeat(2,minmax(0,1fr));
-    gap:12px;
-}
+.semester-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
 
 .semester{
-    text-align:left;
-    padding:18px;
-    border-radius:15px;
-    background:#111113;
-    border:1px solid rgba(255,23,68,.20);
-    color:white;
-    cursor:pointer;
-    transition:.25s;
+    text-align:left;padding:18px;border-radius:15px;background:#111113;
+    border:1px solid rgba(255,23,68,.20);color:white;cursor:pointer;transition:.25s;
 }
 
 .semester:hover{
-    background:var(--red);
-    border-color:var(--red);
-    box-shadow:0 0 20px rgba(255,23,68,.25);
+    background:var(--red);border-color:var(--red);box-shadow:0 0 20px rgba(255,23,68,.25);
 }
 
-.semester strong{
-    display:block;
-    font-size:13px;
-}
-
-.semester span{
-    display:block;
-    margin-top:5px;
-    color:#666;
-    font-size:10px;
-}
-
+.semester strong{display:block;font-size:13px}
+.semester span{display:block;margin-top:5px;color:#666;font-size:10px}
 .semester:hover span{color:#ffe1e7}
 
 /* DATA */
-
-.data-list{
-    display:flex;
-    flex-direction:column;
-    gap:12px;
-}
+.data-list{display:flex;flex-direction:column;gap:12px}
 
 .data-item{
-    padding:18px;
-    border-radius:16px;
-    background:#111113;
+    padding:18px;border-radius:16px;background:#111113;
     border:1px solid rgba(255,23,68,.15);
 }
 
 .data-item h3{font-size:14px}
-
-.data-item p{
-    margin-top:7px;
-    color:#777;
-    font-size:11px;
-    line-height:1.6;
-}
-
-.data-date{
-    display:block;
-    margin-top:8px;
-    color:var(--red);
-    font-size:10px;
-}
+.data-item p{margin-top:7px;color:#777;font-size:11px;line-height:1.6}
+.data-date{display:block;margin-top:8px;color:var(--red);font-size:10px}
 
 .download-btn{
-    display:inline-block;
-    margin-top:12px;
-    padding:8px 13px;
-    border-radius:8px;
-    background:var(--red);
-    color:#fff;
-    text-decoration:none;
-    font-size:10px;
-    font-weight:700;
+    display:inline-block;margin-top:12px;padding:8px 13px;border-radius:8px;
+    background:var(--red);color:#fff;text-decoration:none;font-size:10px;font-weight:700;
 }
 
-/* STATES */
+/* YEAR SECTIONS (PYQ) */
+.year-heading{
+    margin:18px 0 4px;padding-left:10px;border-left:3px solid var(--red);
+    color:#fff;font-size:15px;font-weight:800;
+}
 
+.year-heading:first-child{margin-top:0}
+
+/* STATES */
 .loading{
-    min-height:120px;
-    display:flex;
-    align-items:center;
-    justify-content:center;
-    color:#666;
-    border:1px dashed rgba(255,255,255,.08);
-    border-radius:18px;
-    font-size:12px;
+    min-height:120px;display:flex;align-items:center;justify-content:center;
+    color:#666;border:1px dashed rgba(255,255,255,.08);border-radius:18px;font-size:12px;
 }
 
 .empty{
-    padding:30px;
-    text-align:center;
-    color:#666;
-    border:1px dashed rgba(255,255,255,.08);
-    border-radius:18px;
-    font-size:12px;
+    padding:30px;text-align:center;color:#666;
+    border:1px dashed rgba(255,255,255,.08);border-radius:18px;font-size:12px;
 }
 
 .error{
-    padding:25px;
-    text-align:center;
-    color:#ff6b87;
-    border:1px solid rgba(255,23,68,.18);
-    border-radius:18px;
-    font-size:12px;
+    padding:25px;text-align:center;color:#ff6b87;
+    border:1px solid rgba(255,23,68,.18);border-radius:18px;font-size:12px;
 }
 
 /* FOOTER */
-
 footer{
-    padding:30px 20px;
-    text-align:center;
-    color:#555;
-    font-size:11px;
+    padding:30px 20px;text-align:center;color:#555;font-size:11px;
     border-top:1px solid rgba(255,255,255,.06);
 }
 
 footer strong{color:var(--red)}
 
 /* MOBILE */
-
 @media(max-width:800px){
-
     header{padding:0 20px}
-
     .grid{grid-template-columns:1fr}
-
-    .pyq-grid{
-        grid-template-columns:repeat(2,minmax(0,1fr));
-    }
-
+    .pyq-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
     .hero h1{letter-spacing:-4px}
 }
 
 @media(max-width:450px){
-
     .hero{min-height:410px}
-
     .hero h1{font-size:54px}
-
     .container{width:92%}
-
     .pyq-grid{gap:10px}
-
     .department{padding:20px 10px}
-
     .semester-grid{grid-template-columns:1fr}
-
-    .back-btn{
-        padding:8px 12px;
-        font-size:10px;
-    }
+    .back-btn{padding:8px 12px;font-size:10px}
 }
 </style>
 </head>
@@ -544,49 +277,28 @@ footer strong{color:var(--red)}
 <body>
 
 <header>
-
     <div class="brand">
-
         <div class="brand-mark">S</div>
-
-        <div class="brand-name">
-            SFI <span>GASCT</span>
-        </div>
-
+        <div class="brand-name">SFI <span>GASCT</span></div>
     </div>
 
     <!-- Change this if your main website URL is different -->
-    <a
-        href="https://gasct.github.io/"
-        class="back-btn">
-        Main Website
-    </a>
-
+    <a href="https://gasct.github.io/" class="back-btn">Main Website</a>
 </header>
 
 
 <section class="hero">
-
     <div class="hero-inner">
+        <div class="hero-label">STUDENT PORTAL</div>
 
-        <div class="hero-label">
-            STUDENT PORTAL
-        </div>
-
-        <h1>
-            STUDENTS
-            <br>
-            <span>HUB.</span>
-        </h1>
+        <h1>STUDENTS<br><span>HUB.</span></h1>
 
         <p>
             Academic resources, college updates, previous year
             questions, study materials, notices and downloadable
             resources — all in one place.
         </p>
-
     </div>
-
 </section>
 
 
@@ -595,111 +307,50 @@ footer strong{color:var(--red)}
 <section class="section">
 
     <div class="section-heading">
-
         <small>STUDENT SERVICES</small>
-
         <h2>Everything You Need</h2>
-
     </div>
 
     <div class="live-bar">
-
         <span class="live-dot"></span>
-
         Live content from Firebase
-
     </div>
-
 
     <div class="grid">
 
         <div class="card" onclick="openCollection('college_updates','College Updates')">
-
-            <div class="card-top">
-                <span class="card-number">01</span>
-            </div>
-
+            <div class="card-top"><span class="card-number">01</span></div>
             <h3>College Updates</h3>
-
-            <p>
-                Latest campus updates, announcements,
-                events and student information.
-            </p>
-
+            <p>Latest campus updates, announcements, events and student information.</p>
             <span class="card-arrow">→</span>
-
         </div>
-
 
         <div class="card" onclick="openCollection('academic_calendar','Academic Calendar')">
-
-            <div class="card-top">
-                <span class="card-number">02</span>
-            </div>
-
+            <div class="card-top"><span class="card-number">02</span></div>
             <h3>Academic Calendar</h3>
-
-            <p>
-                Academic dates, semester schedules,
-                examinations and important events.
-            </p>
-
+            <p>Academic dates, semester schedules, examinations and important events.</p>
             <span class="card-arrow">→</span>
-
         </div>
-
 
         <div class="card" onclick="openCollection('study_materials','Study Materials')">
-
-            <div class="card-top">
-                <span class="card-number">03</span>
-            </div>
-
+            <div class="card-top"><span class="card-number">03</span></div>
             <h3>Study Materials</h3>
-
-            <p>
-                Department and semester-wise study
-                materials uploaded by Admin.
-            </p>
-
+            <p>Department and semester-wise study materials uploaded by Admin.</p>
             <span class="card-arrow">→</span>
-
         </div>
-
 
         <div class="card" onclick="openCollection('important_notices','Important Notices')">
-
-            <div class="card-top">
-                <span class="card-number">04</span>
-            </div>
-
+            <div class="card-top"><span class="card-number">04</span></div>
             <h3>Important Notices</h3>
-
-            <p>
-                Important student notices and official
-                announcements.
-            </p>
-
+            <p>Important student notices and official announcements.</p>
             <span class="card-arrow">→</span>
-
         </div>
 
-
         <div class="card" onclick="openCollection('dwd','DWD')">
-
-            <div class="card-top">
-                <span class="card-number">05</span>
-            </div>
-
+            <div class="card-top"><span class="card-number">05</span></div>
             <h3>DWD</h3>
-
-            <p>
-                Downloadable documents, forms, files
-                and resources added through Admin.
-            </p>
-
+            <p>Downloadable documents, forms, files and resources added through Admin.</p>
             <span class="card-arrow">→</span>
-
         </div>
 
     </div>
@@ -710,49 +361,30 @@ footer strong{color:var(--red)}
 <section class="section">
 
     <div class="section-heading">
-
         <small>EXAM RESOURCES</small>
-
         <h2>Previous Year Questions</h2>
-
     </div>
-
 
     <div class="pyq-grid">
 
         <div class="department" onclick="openPYQ('B.Com')">
-
             <div class="department-title">B.Com</div>
-
             <span class="department-sub">6 Semesters</span>
-
         </div>
-
 
         <div class="department" onclick="openPYQ('Sociology')">
-
             <div class="department-title">Sociology</div>
-
             <span class="department-sub">6 Semesters</span>
-
         </div>
-
 
         <div class="department" onclick="openPYQ('English')">
-
             <div class="department-title">English</div>
-
             <span class="department-sub">6 Semesters</span>
-
         </div>
 
-
         <div class="department" onclick="openPYQ('IMA Politics')">
-
             <div class="department-title">IMA Politics</div>
-
             <span class="department-sub">10 Semesters</span>
-
         </div>
 
     </div>
@@ -763,43 +395,22 @@ footer strong{color:var(--red)}
 
 
 <div class="modal" id="modal">
-
     <div class="modal-box">
-
         <div class="modal-header">
-
             <h2 id="modalTitle">Loading</h2>
-
-            <button
-                class="close-btn"
-                onclick="closeModal()">
-                ×
-            </button>
-
+            <button class="close-btn" onclick="closeModal()">×</button>
         </div>
-
         <div id="modalContent" class="data-list"></div>
-
     </div>
-
 </div>
 
 
 <footer>
-
-    <strong>SFI GASCT</strong>
-    · Student Portal
-
+    <strong>SFI GASCT</strong> · Student Portal
     <br><br>
-
     Live content powered by Firebase
-
 </footer>
 
-
-<!-- =====================================================
-     FIREBASE
-===================================================== -->
 
 <script type="module">
 
@@ -813,86 +424,46 @@ import {
 } from "https://www.gstatic.com/firebasejs/11.10.0/firebase-firestore.js";
 
 
-/* =====================================================
-   FIREBASE CONFIG
-===================================================== */
+/* FIREBASE CONFIG */
 
 const firebaseConfig = {
-
-    apiKey:
-    "AIzaSyDQdds-_wrmzMn244auQ0sDcW7e6nI-ck0",
-
-    authDomain:
-    "sfi-gasct.firebaseapp.com",
-
-    projectId:
-    "sfi-gasct",
-
-    storageBucket:
-    "sfi-gasct.firebasestorage.app",
-
-    messagingSenderId:
-    "650993054573",
-
-    appId:
-    "1:650993054573:web:d255e11deb46f453856064"
+    apiKey:"AIzaSyDQdds-_wrmzMn244auQ0sDcW7e6nI-ck0",
+    authDomain:"sfi-gasct.firebaseapp.com",
+    projectId:"sfi-gasct",
+    storageBucket:"sfi-gasct.firebasestorage.app",
+    messagingSenderId:"650993054573",
+    appId:"1:650993054573:web:d255e11deb46f453856064"
 };
 
-
-/* INITIALIZE */
-
 const app = initializeApp(firebaseConfig);
-
 const db = getFirestore(app,"default");
 
 
-/* =====================================================
-   MODAL
-===================================================== */
+/* MODAL */
 
-const modal =
-    document.getElementById("modal");
-
-const modalTitle =
-    document.getElementById("modalTitle");
-
-const modalContent =
-    document.getElementById("modalContent");
-
+const modal = document.getElementById("modal");
+const modalTitle = document.getElementById("modalTitle");
+const modalContent = document.getElementById("modalContent");
 
 function openModal(title){
-
     modalTitle.innerText = title;
-
     modal.classList.add("active");
 }
 
-
 window.closeModal = function(){
-
     modal.classList.remove("active");
-
 };
 
-
-modal.addEventListener(
-    "click",
-    function(event){
-
-        if(event.target === modal){
-            closeModal();
-        }
-
+modal.addEventListener("click",function(event){
+    if(event.target === modal){
+        closeModal();
     }
-);
+});
 
 
-/* =====================================================
-   SAFE HTML
-===================================================== */
+/* SAFE HTML */
 
 function escapeHTML(value){
-
     return String(value ?? "")
         .replace(/&/g,"&amp;")
         .replace(/</g,"&lt;")
@@ -902,266 +473,144 @@ function escapeHTML(value){
 }
 
 
-/* =====================================================
-   SAFE URL
-===================================================== */
+/* SAFE URL */
 
 function safeURL(url){
 
     if(!url) return "";
 
     try{
+        const parsed = new URL(url);
 
-        const parsed =
-            new URL(url);
-
-        if(
-            parsed.protocol === "http:" ||
-            parsed.protocol === "https:"
-        ){
-
+        if(parsed.protocol === "http:" || parsed.protocol === "https:"){
             return parsed.href;
-
         }
-
     }catch(e){}
 
     return "";
 }
 
 
-/* =====================================================
-   FORMAT DATE
-===================================================== */
+/* FORMAT DATE */
 
 function formatDate(value){
 
     if(!value) return "";
 
+    const opts = {day:"2-digit",month:"short",year:"numeric"};
+
     try{
 
-        if(
-            typeof value === "object" &&
-            value.seconds
-        ){
-
-            return new Date(
-                value.seconds * 1000
-            ).toLocaleDateString(
-                "en-IN",
-                {
-                    day:"2-digit",
-                    month:"short",
-                    year:"numeric"
-                }
-            );
-
+        if(typeof value === "object" && value.seconds){
+            return new Date(value.seconds * 1000)
+                .toLocaleDateString("en-IN",opts);
         }
 
-        return new Date(value)
-            .toLocaleDateString(
-                "en-IN",
-                {
-                    day:"2-digit",
-                    month:"short",
-                    year:"numeric"
-                }
-            );
+        return new Date(value).toLocaleDateString("en-IN",opts);
 
     }catch(e){
-
         return String(value);
-
     }
-
 }
 
 
-/* =====================================================
-   GENERIC COLLECTION LOADER
-===================================================== */
+/* GENERIC COLLECTION LOADER */
 
-window.openCollection = async function(
-    collectionName,
-    title
-){
+window.openCollection = async function(collectionName,title){
 
     openModal(title);
 
     modalContent.innerHTML = `
-        <div class="loading">
-            Loading from Firebase...
-        </div>
+        <div class="loading">Loading from Firebase...</div>
     `;
 
     try{
 
-        const snapshot =
-            await getDocs(
-                collection(
-                    db,
-                    collectionName
-                )
-            );
+        const snapshot = await getDocs(collection(db,collectionName));
 
         const records = [];
 
         snapshot.forEach(docSnap => {
-
-            records.push({
-                id:docSnap.id,
-                ...docSnap.data()
-            });
-
+            records.push({id:docSnap.id,...docSnap.data()});
         });
 
-
         if(records.length === 0){
-
             modalContent.innerHTML = `
-                <div class="empty">
-                    No content available yet.
-                </div>
+                <div class="empty">No content available yet.</div>
             `;
-
             return;
         }
-
 
         /* SORT BY DATE WHEN AVAILABLE */
 
         records.sort((a,b)=>{
-
-            const da =
-                new Date(a.date || 0);
-
-            const dbb =
-                new Date(b.date || 0);
-
+            const da = new Date(a.date || 0);
+            const dbb = new Date(b.date || 0);
             return dbb - da;
-
         });
-
 
         modalContent.innerHTML = "";
 
-
         records.forEach(data=>{
 
-            const item =
-                document.createElement("div");
+            const item = document.createElement("div");
+            item.className = "data-item";
 
-            item.className =
-                "data-item";
+            const titleText =
+                data.title || data.name || data.event || "Untitled";
 
+            const description = data.description || data.content || "";
+            const date = data.date || "";
 
-            let titleText =
-                data.title ||
-                data.name ||
-                data.event ||
-                "Untitled";
-
-
-            let description =
-                data.description ||
-                data.content ||
-                "";
-
-
-            let date =
-                data.date ||
-                "";
-
-
-            let html = `
-                <h3>
-                    ${escapeHTML(titleText)}
-                </h3>
-            `;
-
+            let html = `<h3>${escapeHTML(titleText)}</h3>`;
 
             if(description){
-
-                html += `
-                    <p>
-                        ${escapeHTML(description)}
-                    </p>
-                `;
-
+                html += `<p>${escapeHTML(description)}</p>`;
             }
-
 
             if(date){
-
                 html += `
                     <span class="data-date">
-                        ${escapeHTML(
-                            formatDate(date)
-                        )}
+                        ${escapeHTML(formatDate(date))}
                     </span>
                 `;
-
             }
-
 
             /* IMAGE */
 
-            const imageURL =
-                safeURL(
-                    data.imageURL
-                );
-
+            const imageURL = safeURL(data.imageURL);
 
             if(imageURL){
-
                 html += `
                     <img
                         src="${escapeHTML(imageURL)}"
                         alt=""
-                        style="
-                            width:100%;
-                            max-height:250px;
-                            object-fit:cover;
-                            border-radius:12px;
-                            margin-top:12px;
-                        "
+                        style="width:100%;max-height:250px;object-fit:cover;border-radius:12px;margin-top:12px;"
                     >
                 `;
-
             }
-
 
             /* LINK */
 
-            const linkURL =
-                safeURL(
-                    data.pdfURL ||
-                    data.fileURL ||
-                    data.linkURL
-                );
-
+            const linkURL = safeURL(
+                data.pdfURL || data.fileURL || data.linkURL
+            );
 
             if(linkURL){
-
                 html += `
-                    <a
-                        class="download-btn"
-                        href="${escapeHTML(linkURL)}"
-                        target="_blank"
-                        rel="noopener noreferrer">
+                    <a class="download-btn"
+                       href="${escapeHTML(linkURL)}"
+                       target="_blank"
+                       rel="noopener noreferrer">
                         Open / Download
                     </a>
                 `;
-
             }
 
-
             item.innerHTML = html;
-
             modalContent.appendChild(item);
 
         });
-
 
     }catch(error){
 
@@ -1174,272 +623,148 @@ window.openCollection = async function(
                 Please check Firestore Rules.
             </div>
         `;
-
     }
-
 };
 
 
-/* =====================================================
-   PYQ
-===================================================== */
+/* PYQ */
 
 const PYQ = {
-
-    "B.Com":[
-        "1","2","3","4","5","6"
-    ],
-
-    "Sociology":[
-        "1","2","3","4","5","6"
-    ],
-
-    "English":[
-        "1","2","3","4","5","6"
-    ],
-
-    "IMA Politics":[
-        "1","2","3","4","5",
-        "6","7","8","9","10"
-    ]
-
+    "B.Com":["1","2","3","4","5","6"],
+    "Sociology":["1","2","3","4","5","6"],
+    "English":["1","2","3","4","5","6"],
+    "IMA Politics":["1","2","3","4","5","6","7","8","9","10"]
 };
-
 
 window.openPYQ = function(department){
 
-    openModal(
-        department +
-        " · Previous Year Questions"
-    );
+    openModal(department + " · Previous Year Questions");
 
-    modalContent.innerHTML = `
-        <div class="semester-grid"></div>
-    `;
+    modalContent.innerHTML = `<div class="semester-grid"></div>`;
 
-    const grid =
-        modalContent.querySelector(
-            ".semester-grid"
-        );
+    const grid = modalContent.querySelector(".semester-grid");
 
+    PYQ[department].forEach(semesterNumber => {
 
-    PYQ[department].forEach(
-        semesterNumber => {
+        const button = document.createElement("div");
+        button.className = "semester";
 
-            const button =
-                document.createElement("div");
+        button.innerHTML = `
+            <strong>Semester ${semesterNumber}</strong>
+            <span>View question papers</span>
+        `;
 
-            button.className =
-                "semester";
+        button.onclick = () => {
+            loadPYQ(department,semesterNumber);
+        };
 
-
-            button.innerHTML = `
-                <strong>
-                    Semester ${semesterNumber}
-                </strong>
-
-                <span>
-                    View question papers
-                </span>
-            `;
-
-
-            button.onclick = () => {
-
-                loadPYQ(
-                    department,
-                    semesterNumber
-                );
-
-            };
-
-
-            grid.appendChild(button);
-
-        }
-    );
-
+        grid.appendChild(button);
+    });
 };
 
 
-/* =====================================================
-   LOAD PYQ
-===================================================== */
+/* LOAD PYQ (grouped by year, newest first) */
 
-async function loadPYQ(
-    department,
-    semester
-){
+async function loadPYQ(department,semester){
 
-    modalTitle.innerText =
-        department +
-        " · Semester " +
-        semester;
-
+    modalTitle.innerText = department + " · Semester " + semester;
 
     modalContent.innerHTML = `
-        <div class="loading">
-            Loading question papers...
-        </div>
+        <div class="loading">Loading question papers...</div>
     `;
-
 
     try{
 
-        const snapshot =
-            await getDocs(
-                collection(
-                    db,
-                    "pyq"
-                )
-            );
-
+        const snapshot = await getDocs(collection(db,"pyq"));
 
         const records = [];
 
-
         snapshot.forEach(docSnap => {
 
-            const data =
-                docSnap.data();
+            const data = docSnap.data();
 
+            /* Admin stores semester as "1" or "Semester 1" */
 
-            /*
-             Admin stores semester as:
-             "1" / "2" / "3"
-
-             or
-
-             "Semester 1"
-            */
-
-            const storedSemester =
-                String(
-                    data.semester ?? ""
-                )
-                .replace(
-                    "Semester ",
-                    ""
-                )
+            const storedSemester = String(data.semester ?? "")
+                .replace("Semester ","")
                 .trim();
 
-
-            const storedDepartment =
-                String(
-                    data.department ?? ""
-                )
-                .trim();
-
+            const storedDepartment = String(data.department ?? "").trim();
 
             if(
-                storedDepartment ===
-                    department &&
-                storedSemester ===
-                    String(semester)
+                storedDepartment === department &&
+                storedSemester === String(semester)
             ){
-
-                records.push({
-                    id:docSnap.id,
-                    ...data
-                });
-
+                records.push({id:docSnap.id,...data});
             }
-
         });
 
-
         if(records.length === 0){
-
             modalContent.innerHTML = `
                 <div class="empty">
-                    No question papers available
-                    for this semester.
+                    No question papers available for this semester.
                 </div>
             `;
-
             return;
         }
 
+        modalContent.innerHTML = `<div class="data-list"></div>`;
 
-        modalContent.innerHTML = `
-            <div class="data-list"></div>
-        `;
+        const list = modalContent.querySelector(".data-list");
 
+        /* GROUP BY YEAR */
 
-        const list =
-            modalContent.querySelector(
-                ".data-list"
-            );
+        const groups = {};
 
-
-        records.sort((a,b)=>{
-
-            return Number(b.year || 0) -
-                   Number(a.year || 0);
-
+        records.forEach(data => {
+            const y = String(data.year || "Other").trim();
+            if(!groups[y]) groups[y] = [];
+            groups[y].push(data);
         });
 
+        /* NEWEST YEAR FIRST */
 
-        records.forEach(data=>{
-
-            const item =
-                document.createElement("div");
-
-            item.className =
-                "data-item";
-
-
-            let html = `
-                <h3>
-                    ${escapeHTML(
-                        data.subject ||
-                        "Question Paper"
-                    )}
-                </h3>
-            `;
-
-
-            if(data.year){
-
-                html += `
-                    <span class="data-date">
-                        ${escapeHTML(
-                            String(data.year)
-                        )}
-                    </span>
-                `;
-
-            }
-
-
-            const url =
-                safeURL(
-                    data.pdfURL ||
-                    data.fileURL
-                );
-
-
-            if(url){
-
-                html += `
-                    <a
-                        class="download-btn"
-                        href="${escapeHTML(url)}"
-                        target="_blank"
-                        rel="noopener noreferrer">
-                        View / Download PDF
-                    </a>
-                `;
-
-            }
-
-
-            item.innerHTML = html;
-
-            list.appendChild(item);
-
+        const years = Object.keys(groups).sort((a,b)=>{
+            return (Number(b) || 0) - (Number(a) || 0);
         });
 
+        years.forEach(year => {
+
+            const heading = document.createElement("div");
+            heading.className = "year-heading";
+            heading.textContent = year;
+            list.appendChild(heading);
+
+            groups[year]
+                .sort((a,b)=>
+                    String(a.subject || "").localeCompare(String(b.subject || ""))
+                )
+                .forEach(data => {
+
+                    const item = document.createElement("div");
+                    item.className = "data-item";
+
+                    let html = `
+                        <h3>${escapeHTML(data.subject || "Question Paper")}</h3>
+                    `;
+
+                    const url = safeURL(data.pdfURL || data.fileURL);
+
+                    if(url){
+                        html += `
+                            <a class="download-btn"
+                               href="${escapeHTML(url)}"
+                               target="_blank"
+                               rel="noopener noreferrer">
+                                View / Download PDF
+                            </a>
+                        `;
+                    }
+
+                    item.innerHTML = html;
+                    list.appendChild(item);
+                });
+        });
 
     }catch(error){
 
@@ -1452,35 +777,19 @@ async function loadPYQ(
                 Please check Firestore Rules.
             </div>
         `;
-
     }
-
 }
 
 
-/* =====================================================
-   ESC KEY
-===================================================== */
+/* ESC KEY */
 
-document.addEventListener(
-    "keydown",
-    function(event){
-
-        if(event.key === "Escape"){
-            closeModal();
-        }
-
+document.addEventListener("keydown",function(event){
+    if(event.key === "Escape"){
+        closeModal();
     }
-);
+});
 
-
-/* =====================================================
-   FIREBASE CONNECTION TEST
-===================================================== */
-
-console.log(
-    "SFI GASCT Students → Firebase connected"
-);
+console.log("SFI GASCT Students → Firebase connected");
 
 </script>
 
